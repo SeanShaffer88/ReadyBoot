@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "readyboot"
+version = "0.1.0"
+description = "Verify a PC's Secure Boot configuration and apply safe one-click fixes."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+readyboot = "readyboot.cli:main"
+
+[tool.setuptools]
+packages = ["readyboot"]
