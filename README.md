@@ -1,5 +1,9 @@
 # ReadyBoot
 
+Check Secure Boot and review fixes for a limited set of problems.
+
+Run from source with Python. Start with the check and read its result before allowing changes.
+
 ReadyBoot checks whether a PC's Secure Boot configuration is correct and, where it safely can,
 fixes it with one click. It works on **Windows** and **Linux** and needs only the Python standard
 library.
