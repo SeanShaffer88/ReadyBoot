@@ -2,11 +2,20 @@
 
 Check Secure Boot and review fixes for a limited set of problems.
 
+**On this page:** [Start here](#start-here) · [Guide](#help-and-reference)
+
+## Start here
+
 Run from source with Python. Start with the check and read its result before allowing changes.
 
 ReadyBoot checks whether a PC's Secure Boot configuration is correct and, where it safely can,
 fixes it with one click. It works on **Windows** and **Linux** and needs only the Python standard
 library.
+
+## Help and reference
+
+<details>
+<summary>Usage and troubleshooting</summary>
 
 ## What it checks
 
@@ -63,15 +72,6 @@ Install as a command with `pip install .`, then run `readyboot check`.
 - `readyboot/fixer.py` holds the allowlist of fixes. A dry run never executes anything, a fix is refused without elevation, and execution stops at the first failed command.
 - `readyboot/runner.py` runs commands as argument lists without a shell.
 
-## Development
-
-```bash
-python -m unittest discover -s tests -t .
-```
-
-The tests use simulated EFI variable files and fake command output, so they run anywhere.
-Windows probe output and the Tkinter window still need manual testing on real hardware.
-
 ## Limitations
 
 - Secure Boot status depends on the firmware and OS reporting it correctly. Some firmware hides EFI variables from the OS; ReadyBoot reports those as "unknown" rather than guessing.
@@ -81,3 +81,19 @@ Windows probe output and the Tkinter window still need manual testing on real ha
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+</details>
+
+<details>
+<summary>Build, tests and automation</summary>
+
+## Development
+
+```bash
+python -m unittest discover -s tests -t .
+```
+
+The tests use simulated EFI variable files and fake command output, so they run anywhere.
+Windows probe output and the Tkinter window still need manual testing on real hardware.
+
+</details>
